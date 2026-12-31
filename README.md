@@ -1,6 +1,6 @@
 # python-course-design
 
-**Author: Rochel Feukam **
+**Author: Rochel Feukam**
 
 ## Python Course Design Project
 This is a console-based Student Management System written in Python. It allows the user to add, delete, edit, and display student information through a menu.
